@@ -1,0 +1,352 @@
+/* DEV: WYATT GRENIER [grenier.wyatt@gmail.com] */
+@import url('https://fonts.googleapis.com/css2?family=Bagel+Fat+One&display=swap');
+:root{
+    --white: #ffffff;
+    --plum: #E3AAEF;
+    --bright-lavender: #C473EC;
+    --crimson-violet: #4F0A3A;
+}
+*{
+    font-family: "Bagel Fat One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+}
+
+a{
+    color: inherit;
+    text-decoration: none;
+}
+a:hover{
+    transition: 0.5s;
+    color: var(--plum);
+}
+
+header{
+    background-color: var(--crimson-violet);
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    justify-content: space-between;
+    border-bottom-style: solid;
+    border-color: var(--plum);
+    border-bottom-width: 3px;
+    .price{
+        padding:0.5rem 1rem;
+        border-radius: 15px;
+        background-color: var(--plum);
+        color: black;
+        box-shadow: 0px 5px 0px var(--bright-lavender);
+    }
+    img{
+        width: 5%;
+    }
+    nav ul{
+        align-items: center;
+        display: flex;
+        li{
+            list-style: none;
+            padding: 1rem;
+            color: var(--white);
+        }
+    }
+}
+
+section.hero{
+    color: var(--white);
+    text-align: center;
+    background-color: var(--crimson-violet);
+    padding: 2rem 0;
+    *{
+        margin: 1rem;
+    }
+    img{
+        width: 25%;
+    }
+    .hero-btn{
+        box-shadow: 0px 5px 0px var(--bright-lavender);
+        border-color: var(--crimson-violet);
+        border-style: solid;
+        border-radius: 10px;
+        padding: 1rem;
+        margin:2.5% 42.5%;
+        color: var(--crimson-violet);
+        background-color: var(--plum);
+    }
+}
+section.separator{
+    background-color: var(--plum);
+    border-bottom-style: solid;
+    border-bottom-color: var(--crimson-violet);
+    ul{
+        display: flex;
+        justify-content: center;
+        li{
+            padding: 1rem;
+            padding-left: 0.4rem ;
+            list-style-type: none;
+        }
+        li.stars{
+            margin-right: 0;
+            padding-right: 0;
+        }
+    }
+}
+
+section.rules{
+    background-color: var();
+    padding-top: 2.5%;
+    color: var(--crimson-violet);
+    h2{
+        padding-left: 5%;
+        font-size: 4rem;
+        text-shadow: 5px 5px var(--bright-lavender);
+    }
+    p{
+        padding-left: 5%;
+    }
+    .goal{
+        color: var(--white);
+        display: flex;
+        align-items: center;
+        background-color: var(--crimson-violet);
+        box-shadow: 10px 10px 0px var(--bright-lavender);
+        margin-left: 5%;
+        margin-top: 2.5%;
+        margin-bottom: 2.5%;
+        padding: 1rem;
+        width: 50%;
+        border-radius: 15px;
+        h3{
+            font-size: 2rem;
+            color: var(--plum);
+        }
+        p{
+            margin-left: 2%;
+        }
+    }
+    .rules-container{
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 2.5rem 1.5rem;
+        justify-content: center;
+        .card-rule{
+            position: relative;
+            background-color: var(--plum); 
+            box-shadow: 5px 5px 0px var(--bright-lavender); 
+            padding: 2rem;
+            padding-top: 2rem ;
+            border-radius: 15px;
+            border-style: solid;
+            p{
+                padding-left: 0;
+                font-family:Arial, Helvetica, sans-serif;
+            }
+            .bold-txt{
+                font-weight: bold;
+            }
+            .step-number{
+                position: absolute; 
+                top: -15%; 
+                left: 2.5%;
+                width: 2rem; 
+                height: 2rem;
+
+                display: flex;
+                align-items: center; 
+                justify-content: center; 
+                padding-left: 0;
+                background-color: var(--white);
+                font-weight: bold;
+                font-family: inherit;
+                border-radius: 100%;
+                border-style: solid;
+                border-color: var(--crimson-violet);
+            }
+        }
+    }
+    .end-game{
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        margin-bottom: 2%;
+        gap: 2rem;
+        div{
+            border-radius: 15px;
+            border-style: solid;
+            border-width: 3.5px;
+            border-color: var(--crimson-violet);
+            background-color: var(--plum);
+            p, h3{  
+                padding: 2%;
+            }
+            p{
+                margin-top: -3%;
+                margin-bottom: 2%;
+                font-family:Arial, Helvetica, sans-serif;
+            }
+        }
+        div:last-child{
+            background-color: var(--bright-lavender);
+        }
+    }
+}
+
+section.buy{
+    padding-bottom: 5%;
+    background-color: var(--plum);
+    div.product-container{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding: 2% 10%;
+        img{
+            width: 80%;
+            border-radius: 15px;
+            border-style: solid;
+            border-color: var(--crimson-violet);
+            box-shadow: 10px 10px 0px var(--bright-lavender);
+        }
+        div{
+            color: var(--crimson-violet);
+            h2{
+                text-shadow: 5px 5px var(--white    );
+                font-size: 4rem;
+            }
+            .price{
+                font-size: 4.5rem;
+            }
+            ul{
+                li{
+                    font-size: 1.2rem;
+                    padding: 1rem 0;
+                    width: 90%;
+                    border-bottom-style: dashed;
+                    list-style-type: none;
+                }
+            }
+        }
+        .btn-buy{
+            border-radius: 15px;
+            margin-top: 5%;
+            padding: 2.5%;
+            background-color: var(--crimson-violet);
+            color: var(--white);
+            text-align: center;
+            margin-right: 25rem;
+            box-shadow: 0px 5px 0px var(--bright-lavender);
+        }
+    }
+}
+
+footer{
+    color: var(--plum);
+    background-color: var(--crimson-violet);
+    text-align: center;
+    padding: 2%;
+    .team{
+        font-family:Arial, Helvetica, sans-serif;
+    }
+    ul{
+        display: flex;
+        justify-content: center;
+        margin-top: 2%;
+        margin-bottom: 2%;
+        gap: 2%;
+        li{
+            list-style-type: none;
+            padding: 1rem;
+            background-color: var(--plum);
+            color: var(--crimson-violet);
+            border-radius: 15px;
+        }
+    }
+}
+
+
+@media screen and (max-width: 768px){
+    header{
+        img{
+            width: 15%;
+        }
+        font-size: 0.75rem;
+    }
+    section.hero{
+        img{
+            width: 60%;
+        }
+        .hero-btn{
+        margin:2.5% 30%;
+        }
+    }
+    section.rules{
+        h2{
+            font-size: 3rem;
+            margin-bottom: 2%;
+        }
+        p{
+            margin-top: 2%;
+            margin-bottom: 2%;
+        }
+        .goal{
+            width: 80%;
+        }
+        .rules-container{
+            grid-template-columns: 1fr;
+        }
+        .end-game{
+            grid-template-columns: 1fr;
+        }
+    }
+    section.buy{
+        padding: 0;
+        div.product-container{
+            justify-content: center;
+            grid-template-columns: 1fr;
+            img{
+                width: 100%;
+            }
+            div{
+                width: 100%;
+                h2{
+                    text-shadow: 5px 5px var(--white);
+                    font-size: 2.25rem;
+                }
+                .price{
+                    text-align: center;
+                    font-size: 3rem;
+                }
+                ul{
+                    li{
+                        font-size: 0.8rem;
+                        padding: 1.2rem 0;
+                        width: 100%;
+                    }
+                }
+            }
+            .btn-buy{
+                border-radius: 15px;
+                margin-top: 5%;
+                padding: 5% 10.5%;
+                margin-left: 5%;
+                margin-right: 5%;
+            }
+        }
+    }
+    footer{
+        ul{
+            li{
+                padding: 1rem;
+                font-size: 0.7rem;
+                border-radius: 15px;
+            }
+        }
+    }
+}
