@@ -93,3 +93,82 @@ section.separator{
         }
     }
 }
+
+section.rules{
+    background-color: var();
+    padding-top: 2.5%;
+    color: var(--crimson-violet);
+    h2{
+        padding-left: 5%;
+        font-size: 4rem;
+        text-shadow: 5px 5px var(--bright-lavender);
+    }
+    p{
+        padding-left: 5%;
+    }
+    .goal{
+        color: var(--white);
+        display: flex;
+        align-items: center;
+        background-color: var(--crimson-violet);
+        box-shadow: 10px 10px 0px var(--bright-lavender);
+        margin-left: 5%;
+        margin-top: 2.5%;
+        margin-bottom: 2.5%;
+        padding: 1rem;
+        width: 50%;
+        border-radius: 15px;
+        h3{
+            font-size: 2rem;
+            color: var(--plum);
+        }
+        p{
+            margin-left: 2%;
+        }
+    }
+    .rules-container{
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 2.5rem 1.5rem;
+        justify-content: center;
+        .card-rule{
+            position: relative;
+            background-color: var(--plum); 
+            box-shadow: 5px 5px 0px var(--bright-lavender); 
+            padding: 2rem;
+            padding-top: 2rem ;
+            border-radius: 15px;
+            border-style: solid;
+            p{
+                padding-left: 0;
+                font-family:Arial, Helvetica, sans-serif;
+            }
+            .bold-txt{
+                font-weight: bold;
+            }
+            .step-number{
+                position: absolute; 
+                top: -15%; 
+                left: 2.5%;
+                width: 2rem; 
+                height: 2rem;
+
+                display: flex;
+                align-items: center; 
+                justify-content: center; 
+                padding-left: 0;
+                background-color: var(--white);
+                font-weight: bold;
+                font-family: inherit;
+                border-radius: 100%;
+                border-style: solid;
+                border-color: var(--crimson-violet);
+            }
+        }
+    }
+}
