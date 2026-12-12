@@ -199,3 +199,49 @@ section.rules{
         }
     }
 }
+
+section.buy{
+    padding-bottom: 5%;
+    background-color: var(--plum);
+    div.product-container{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding: 2% 10%;
+        img{
+            width: 80%;
+            border-radius: 15px;
+            border-style: solid;
+            border-color: var(--crimson-violet);
+            box-shadow: 10px 10px 0px var(--bright-lavender);
+        }
+        div{
+            color: var(--crimson-violet);
+            h2{
+                text-shadow: 5px 5px var(--white    );
+                font-size: 4rem;
+            }
+            .price{
+                font-size: 4.5rem;
+            }
+            ul{
+                li{
+                    font-size: 1.2rem;
+                    padding: 1rem 0;
+                    width: 90%;
+                    border-bottom-style: dashed;
+                    list-style-type: none;
+                }
+            }
+        }
+        .btn-buy{
+            border-radius: 15px;
+            margin-top: 5%;
+            padding: 2.5%;
+            background-color: var(--crimson-violet);
+            color: var(--white);
+            text-align: center;
+            margin-right: 25rem;
+            box-shadow: 0px 5px 0px var(--bright-lavender);
+        }
+    }
+}
