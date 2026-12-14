@@ -29,15 +29,6 @@ Le principe est simple : face à une carte *Situation* (souvent absurde ou issue
 
 ---
 
-## 👥 L'équipe
-
-Projet réalisé par :
-
-* Mathis Boussoualim
-* Baptiste Carpentier
-* Adam Bonnaire
-* Mila Lapoux
-
 ## 🎨 Charte graphique
 
 | Couleur | Code |
@@ -48,3 +39,16 @@ Projet réalisé par :
 | Blanc | `#ffffff` |
 
 **Typographies :** Bagel Fat One (titres) et Nunito (textes), via Google Fonts.
+
+---
+
+## 👥 L'équipe
+
+Projet réalisé par :
+
+* Mathis Boussoualim
+* Baptiste Carpentier
+* Adam Bonnaire
+* Mila Lapoux
+
+
