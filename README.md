@@ -37,3 +37,5 @@ Projet réalisé par :
 * Baptiste Carpentier
 * Adam Bonnaire
 * Mila Lapoux
+
+## 🎨 Charte graphique
