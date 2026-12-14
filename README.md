@@ -26,3 +26,14 @@ Le principe est simple : face à une carte *Situation* (souvent absurde ou issue
 
 - **Frontend :** HTML5 / CSS3 / JavaScript
 - **Hébergement / Déploiement :** GitHub Pages
+
+---
+
+## 👥 L'équipe
+
+Projet réalisé par :
+
+* Mathis Boussoualim
+* Baptiste Carpentier
+* Adam Bonnaire
+* Mila Lapoux
