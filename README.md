@@ -42,4 +42,9 @@ Projet réalisé par :
 
 | Couleur | Code |
 |---|---|
+| Lilas clair | `#e3aaef` |
+| Violet moyen | `#c473ec` |
+| Bordeaux | `#4f0a3a` |
+| Blanc | `#ffffff` |
+
 
