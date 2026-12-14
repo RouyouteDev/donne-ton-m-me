@@ -14,6 +14,10 @@
     padding: 0;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 a{
     color: inherit;
     text-decoration: none;
@@ -32,12 +36,17 @@ header{
     border-bottom-style: solid;
     border-color: var(--plum);
     border-bottom-width: 3px;
+    position: sticky;
+    top:0;
+    z-index: 200;
+    font-size: 1rem;
     .price{
         padding:0.5rem 1rem;
         border-radius: 15px;
         background-color: var(--plum);
         color: black;
         box-shadow: 0px 5px 0px var(--bright-lavender);
+        margin-left: 50px;
     }
     img{
         width: 5%;
@@ -45,6 +54,7 @@ header{
     nav ul{
         align-items: center;
         display: flex;
+        gap:50px;
         li{
             list-style: none;
             padding: 1rem;
@@ -74,6 +84,9 @@ section.hero{
         color: var(--crimson-violet);
         background-color: var(--plum);
     }
+    #hero-btn:hover{
+        color: var(--white);
+    }
 }
 section.separator{
     background-color: var(--plum);
@@ -98,6 +111,9 @@ section.rules{
     background-color: var();
     padding-top: 2.5%;
     color: var(--crimson-violet);
+    margin-left: 15%;
+    margin-right: 15%;
+    margin-bottom: 3%;
     h2{
         padding-left: 5%;
         font-size: 4rem;
@@ -136,6 +152,10 @@ section.rules{
         grid-template-columns: 1fr 1fr 1fr;
         gap: 2.5rem 1.5rem;
         justify-content: center;
+        .card-rule:hover{
+            transition: 1s ease;
+            scale: 1.1;
+        }
         .card-rule{
             position: relative;
             background-color: var(--plum); 
@@ -150,6 +170,7 @@ section.rules{
             }
             .bold-txt{
                 font-weight: bold;
+                font-weight: 200;
             }
             .step-number{
                 position: absolute; 
@@ -202,13 +223,15 @@ section.rules{
 
 section.buy{
     padding-bottom: 5%;
+    padding-top:3%;
     background-color: var(--plum);
     div.product-container{
         display: grid;
         grid-template-columns: 1fr 1fr;
         padding: 2% 10%;
+        align-items: center;
         img{
-            width: 80%;
+            width: 70%;
             border-radius: 15px;
             border-style: solid;
             border-color: var(--crimson-violet);
@@ -267,9 +290,12 @@ footer{
             color: var(--crimson-violet);
             border-radius: 15px;
         }
+        li:hover{
+            transition: 1s ease;
+            scale: 1.1;
+        }
     }
 }
-
 
 @media screen and (max-width: 768px){
     header{
@@ -348,5 +374,11 @@ footer{
                 border-radius: 15px;
             }
         }
+    }
+}
+
+@media screen and (min-width: 1921px) {
+    header{
+        font-size: 1.7rem;
     }
 }
