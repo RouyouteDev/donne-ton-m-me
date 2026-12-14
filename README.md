@@ -39,3 +39,7 @@ Projet réalisé par :
 * Mila Lapoux
 
 ## 🎨 Charte graphique
+
+| Couleur | Code |
+|---|---|
+
