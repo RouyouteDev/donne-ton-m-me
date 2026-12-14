@@ -38,7 +38,6 @@ Le principe est simple : face à une carte *Situation* (souvent absurde ou issue
 | Bordeaux | `#4f0a3a` |
 | Blanc | `#ffffff` |
 
-
 **Typographies :** Bagel Fat One (titres) et Nunito (textes), via Google Fonts.
 
 ---
